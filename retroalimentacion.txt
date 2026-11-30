@@ -1,0 +1,13 @@
+Compartan el enlace con al menos 2 usuarios externos (familiares o compañeros de otra carrera) y pídanles que identifiquen en menos de 5 segundos cuál es el nivel de riesgo en el mapa y qué acción tomarían. 
+Documenten su retroalimentación.
+
+Que acciones tomarías considerando el nivel de riesgo del evento?
+
+R1: Llamar a 911
+R2: Sino es mi zona, intentar comunicarme con algún conocido que pueda llegar a ser posible afectado en esa zona
+
+
+Fue fácil identificar el nivel de riesgo?
+
+R1: Si, es considerablemente sencillo de entender toda la interfaz que tiene
+R2: Algo, me confundí sobre como llegar a detalles o que es lo estoy observando pero con un poco de practica es sencilla
